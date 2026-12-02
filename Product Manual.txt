@@ -1,0 +1,52 @@
+📝 產品說明書 / Product Manual
+【中文版】
+感謝您購買 AI 著色圖生成器！
+這款工具能幫助您快速將照片轉化為高品質的線稿圖。
+
+🚀 快速開始：
+執行程式： 雙擊打開 ColoringPageGenerator.exe。
+
+選取照片： 點擊「第一步」按鈕，選擇您電腦中的照片（支援中文路徑）。
+
+調整粗細： 拖動中間的滑桿來改變線條的厚度。
+
+儲存成品： 點擊「第三步」按鈕，設定儲存位置即可完成。
+
+💡 專業調校建議：
+針對兒童著色： 建議將滑桿調至 3 - 6，生成的粗黑邊線條能讓小朋友更容易在框內塗色。
+
+針對複雜/精細圖片： 如果您的原圖細節非常多（例如風景、精細的曼陀羅、寫實人物），請將滑桿調至 1 - 2。這樣可以保留更多原圖的細節，避免線條因太粗而糊成一團。
+
+⚠️ 注意事項：
+本程式僅支援 Windows 10/11 系統。
+
+轉換後建議儲存為 .jpg 格式以獲得最佳相容性。
+
+【English Version】
+Thank you for purchasing the AI Coloring Page Creator!
+This tool helps you quickly transform photos into high-quality line art.
+
+🚀 Quick Start:
+Launch Tool: Double-click ColoringPageGenerator.exe.
+
+Select Photo: Click the "Step 1" button and choose a photo from your computer.
+
+Adjust Thickness: Drag the slider in the middle to change the line weight.
+
+Save Result: Click the "Step 3" button and choose where to save your new coloring page.
+
+💡 Pro Tuning Tips:
+For Kids: We recommend setting the slider to 3 - 6. The bold outlines make it much easier for young children to stay within the lines.
+
+For Detailed Images: If your original photo is highly detailed (e.g., landscapes, intricate patterns, or realistic portraits), please adjust the slider to 1 - 2. This ensures that fine details are preserved and prevents the lines from merging together.
+
+⚠️ Important Notes:
+This application is designed for Windows 10/11.
+
+We recommend saving the output as .jpg for the best compatibility.
+
+關於開發者 / About the Developer
+由 沈六玄遊戲工作室 研發製作。
+如有任何問題或建議，歡迎透過 Gumroad 聯繫我們。
+Developed by Shen Liuxuan Game Studio.
+For any questions or support, please contact us via Gumroad.
